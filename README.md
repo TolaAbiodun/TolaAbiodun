@@ -1,7 +1,6 @@
 ### Hi there 👋 I'm Tola Abiodun
 
 - 🔭 I’m currently building and managing Mobile Applications (iOS and Android).
-- 🌱 I’m currently learning to become a techpreneur
 - 👯 I’m looking to collaborate with you
 - 💬 Ask me about anything
 - 📫 How to reach me: Find social links below
